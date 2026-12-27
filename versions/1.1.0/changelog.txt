@@ -1,1 +1,43 @@
-A timestamp of "987654321098765" will be recognised as an undetermined release date.
+# ThreadCraft: Релиз 1.0.1 → 1.1.0
+
+## Перед обновлением
+
+- Убраны моды (3): их блоки и предметы пропадут из миров. Перед обновлением сделай резервную копию мира.
+
+## Новые моды
+
+- **VeinMiner Enchantment**
+- **Fast Leaf Decay**
+- **HT's TreeChop**
+- **Corpse**
+- **Corpse x Cosmetic Armor Reworked Compat**
+- **Cosmetic Armor Reworked**
+- **Create Aeronautics: Mekanism Compatibility Continued**
+- **Sable CleanUp**
+- **friendswine**
+- **Wavify**
+- **Create: Treadmill**
+- **Create: Electric Blaze**
+- **Chest Preview**
+- **Create: Linear Bearing**
+- **Create: Lift n' Load |  Simulated/Aeronautics Addon**
+- **Dashpanels**
+- **Iris Shaders**
+- **Quark**
+- **Zeta**
+- **Modpack Update Checker**
+
+## Убранные моды
+
+- Applied Energistics 2
+- Applied Mekanistics
+- Create: Applied Kinetics
+
+## Геймплей
+
+- Рецепты: 2 новых рецепта. Загляни в JEI или EMI.
+- Обновлена книга квестов. Прогресс сохранится.
+
+## Настройки
+
+- Изменены настройки: fancymenu.
