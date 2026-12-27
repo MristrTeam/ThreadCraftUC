@@ -13,19 +13,20 @@
 - **Corpse x Cosmetic Armor Reworked Compat**
 - **Cosmetic Armor Reworked**
 - **Create Aeronautics: Mekanism Compatibility Continued**
-- **Sable CleanUp**
 - **friendswine**
 - **Wavify**
 - **Create: Treadmill**
 - **Create: Electric Blaze**
-- **Chest Preview**
-- **Create: Linear Bearing**
-- **Create: Lift n' Load |  Simulated/Aeronautics Addon**
 - **Dashpanels**
 - **Iris Shaders**
 - **Quark**
 - **Zeta**
 - **Modpack Update Checker**
+- **Crash Assistant**
+- **Chest Preview**
+- **Sable CleanUp**
+- **Create: Linear Bearing**
+- **Linear Bearings Fix**
 
 ## Убранные моды
 
@@ -37,7 +38,8 @@
 
 - Рецепты: 2 новых рецепта. Загляни в JEI или EMI.
 - Обновлена книга квестов. Прогресс сохранится.
+- Новые текстуры или музыка.
 
 ## Настройки
 
-- Изменены настройки: fancymenu.
+- Изменены настройки: crash_assistant, fancymenu, modpack-update-checker.
