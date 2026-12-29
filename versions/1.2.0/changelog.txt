@@ -1,0 +1,25 @@
+- Версия: 1.1.0 → 1.2.0
+
+### Добавлено
+
+- Terralith v2.6.2 ~ Neoforge Mod 1.21.1
+- [EMF] Entity Model Features 3.3.17-neoforge-1.21
+- Not Enough Animations 1.12.8-1.21.1 - NeoForge
+- Create: Structures Create: Structures 1.0.0
+- Create: Structures Arise Create: Structures Arise 176.49.49
+- Create: Easy Structures Create: Easy Structures 0.2a
+- Create Aeronautics Discovery Create Aeronautics Discovery 2.4.0
+- Lithostitched v1.8.1 ~ Neoforge 21.1
+
+### Удалено
+
+- Earth Platform
+
+### Конфиги
+
+- изменён client-overrides/options.txt
+- изменён overrides/config/fancymenu/customization/pause_screen_layout.txt
+- изменён overrides/config/fancymenu/options.txt
+- изменён overrides/config/ftbquests/quests/chapters/23f2f7b2d5e479bf.snbt
+- изменён overrides/config/modpack-update-checker/config.json
+- изменён overrides/kubejs/server_scripts/recipes.js
